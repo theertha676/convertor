@@ -1,0 +1,107 @@
+/* Basic container styling */
+body {
+  margin: 0;
+  font-family: 'Share Tech Mono', monospace;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Main container */
+.container {
+  position: relative;
+  z-index: 5;
+  background: rgba(0,0,0,0.65);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 80px auto;
+  width: 400px;
+  box-shadow: 0 0 20px rgba(0,255,200,0.3);
+}
+
+/* Gears rotating */
+.gear {
+  width: 80px;
+  height: 80px;
+  background: url('https://cdn-icons-png.flaticon.com/512/911/911409.png') no-repeat center/contain;
+  position: absolute;
+  opacity: 0.2;
+  animation: spin 8s linear infinite;
+}
+.gear1 { top: 50px; left: 20px; }
+.gear2 { top: 300px; right: 50px; animation-duration: 12s; }
+.gear3 { bottom: 80px; left: 200px; animation-duration: 15s; }
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Floating Robots */
+.robot {
+  position: absolute;
+  font-size: 60px;
+  opacity: 0.15;
+  animation: float 6s ease-in-out infinite alternate;
+}
+
+.robot1 { top: 150px; left: 80px; animation-duration: 7s; }
+.robot2 { bottom: 120px; right: 100px; animation-duration: 9s; }
+.robot3 { top: 400px; left: 250px; animation-duration: 11s; }
+
+@keyframes float {
+  from { transform: translateY(0) rotate(0deg); }
+  to { transform: translateY(-40px) rotate(20deg); }
+}
+
+/* Popup background overlay */
+.popup {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 25, 47, 0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup box */
+.popup-content {
+  background: #112240;
+  padding: 25px 35px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #64ffda;
+  box-shadow: 0 0 25px rgba(100, 255, 218, 0.5);
+  font-size: 20px;
+  animation: zoomIn 0.3s ease-in-out;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #64ffda;
+  cursor: pointer;
+}
+
+.close:hover { color: #ff4b5c; }
+
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 12px;
+  background: rgba(0,0,0,0.6);
+  border-top: 1px solid #00f5d4;
+  margin-top: 40px;
+}

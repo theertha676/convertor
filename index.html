@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Converter for Engineers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated gears background -->
+  <div class="gear gear1"></div>
+  <div class="gear gear2"></div>
+  <div class="gear gear3"></div>
+
+  <!-- Floating robots -->
+  <div class="robot robot1">🤖</div>
+  <div class="robot robot2">🛠️</div>
+  <div class="robot robot3">⚙️</div>
+
+  <!-- Main container -->
+  <div class="container">
+    <h1>Unit Converter ⚙️</h1>
+
+    <label for="category">Choose Category:</label>
+    <select id="category" onchange="loadUnits()">
+      <option value="">-- Select --</option>
+      <option value="length">Length</option>
+      <option value="temperature">Temperature</option>
+      <option value="weight">Weight</option>
+    </select>
+
+    <div class="converter">
+      <input type="number" id="inputValue" placeholder="Enter value">
+      <select id="fromUnit"></select>
+      <select id="toUnit"></select>
+      <button onclick="convert()">Convert</button>
+    </div>
+  </div>
+
+  <!-- Popup Modal -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+      <p id="popup-result"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>–dhanushb_dsatm</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
